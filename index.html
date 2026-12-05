@@ -41,6 +41,8 @@ nav li.on a{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
 .sec{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:15px;font-weight:600;color:var(--red)}
 article h2{font:700 clamp(30px,4.2vw,46px)/1.3 "Noto Naskh Arabic",serif;margin:6px 0 14px}
 .lede{font-size:20px;line-height:1.7;color:var(--soft);margin:0 0 18px}
+.authors{margin:0 0 10px;font-size:15px;line-height:1.8;color:var(--soft)}
+.authors b{color:var(--ink);font-weight:600}
 .by{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-block:1px solid var(--rule);padding-block:10px;font-size:14px;color:var(--soft)}
 .by b{color:var(--ink);font-weight:600}
 .share{display:flex;gap:8px}
@@ -111,8 +113,9 @@ footer p{margin:4px 0 0;opacity:.75}
 <div class="sec">محليات</div>
 <h2>نوة قاسم تُغرق شوارع الإسكندرية وتتسبب في انهيار شرفات وأسقف</h2>
 <p class="lede">إصابة ثلاث سيدات بسقوط شرفة في الورديان، وشركة الصرف الصحي تدفع بـ135 سيارة ومعدة لشفط مياه الأمطار</p>
+<p class="authors ui"><span>إعداد:</span> <b>أروى يسري</b>، <b>فرح حماده</b>، <b>رضوى عمرو</b>، <b>إسراء خميس</b>، <b>زياد فرج</b></p>
 <div class="by ui">
-<span>كتب: <b>فريق تحرير مدار</b> &nbsp; <span id="pub"></span></span>
+<span id="pub"></span>
 <span class="share"><button type="button" id="copy">نسخ الرابط</button><button type="button" id="size">تكبير الخط</button></span>
 </div>
 
@@ -176,17 +179,6 @@ footer p{margin:4px 0 0;opacity:.75}
 <section class="wrap more">
 <h5 class="ui">من قسم محليات</h5>
 <div class="cards" id="cards"></div>
-</section>
-
-<section class="wrap team ui">
-<h5>إعداد</h5>
-<ul>
-<li>أروى يسري</li>
-<li>فرح حماده</li>
-<li>رضوى عمرو</li>
-<li>إسراء خميس</li>
-<li>زياد فرج</li>
-</ul>
 </section>
 
 <footer><div class="wrap">
